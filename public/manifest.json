@@ -1,0 +1,17 @@
+{
+  "name": "Verb Blitz",
+  "short_name": "VerbBlitz",
+  "description": "A2 English Past Tense Space Shooter",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#06080f",
+  "theme_color": "#06080f",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
